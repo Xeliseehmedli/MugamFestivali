@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Arizonia&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+.event-header-bar {
+  margin-top: 100px;
+  margin-left: 160px;
+}
+.event-header-text {
+  font-family: "Poppins" serif;
+  font-size: 60px;
+}
+.event-line{
+  background-color: #cea24b;
+  height: 5px;
+  width: 230px;
+}
+
+.image {
+  max-height: 230px;
+  aspect-ratio: 1.65/1;
+}
+
+.image img {
+  width: 70%;
+  height: 80%;
+}
+.container {
+  display: flex;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.future-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-left: 9.5%;
+}
+
+.texts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 30px;
+  row-gap: 10px;
+  flex-direction: column;
+}
+
+.text-block {
+  display: flex;
+  flex-direction: column;
+  right: 50%;
+}
+
+.future-main-text {
+  font-family: "Poppins" serif;
+  font-weight: 400;
+  font-size: 26px;
+}
+#main-text {
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.sub-text {
+  font-size: 18px;
+  color: #555;
+}
+#sub-text {
+  margin-top: 17%;
+}
+.line2 {
+  border: 1px;
+  background-color: black;
+  width: 1400px;
+  height: 2px;
+}
+.Line2 {
+  width: 83%;
+  margin-left: 9%;
+}
+.line-bar {
+  margin-top: -20px;
+}
+.add {
+  width: 15px;
+  height: 15px;
+}
+.add-icon {
+  margin-top: -2%;
+  margin-left: 9%;
+}

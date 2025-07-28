@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Arizonia&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+.mugam-header-bar {
+  margin-top: 100px;
+  margin-left: 160px;
+}
+.mugam-header-text {
+  font-family: "Poppins" serif;
+  font-size: 60px;
+}
+.mugam-line {
+  background-color: #cea24b;
+  height: 5px;
+  width: 245px;
+}
+.header-symbolic {
+  display: flex;
+  margin-left: -3%;
+  margin-top: 3%;
+}
+.PartnerLogos img {
+  width: 45%;
+}
+.mugam-main-text {
+  font-family: "Poppins" serif;
+  font-size: 60px;
+}
+.news-line {
+  background-color: #cea24b;
+  height: 7px;
+  width: 170px;
+}
+.mugam-main-content {
+  margin-top: 140px;
+  margin-left: 160px;
+}
+.news-image img {
+  margin-left: 20%;
+  width: 250px;
+  margin-top: 1%;
+  margin-left: 10%;
+}
+
+.news-text {
+  margin-left: 10%;
+  margin-top: 1%;
+}
+.cubic {
+  margin-right: 8px;
+  width: 7px;
+}
+.announcment {
+  font-size: 14.5px;
+  margin-top: 3%;
+ 
+
+}
+.news-header {
+  font-size: 13px;
+  margin-left: -3%;
+}
+.main {
+  display: flex;
+  margin-top: 1%;
+  margin-left: 9%;
+  gap: 60px;
+}
+.background {
+  margin-top: 3%;
+  width: 100%;
+  height: 30vh;
+}
+.link-contact {
+  display: flex;
+  margin-left: 48%;
+}
+.mugam-footer-content {
+  display: flex;
+  gap: 90px;
+}
+.mugam-logo {
+  margin-left: 4%;
+}
+.mugam-logo img {
+  width: 100%;
+  margin-top: 23%;
+}
+.footer-section1 {
+  color: white;
+  margin-top: 45px;
+}
+.footer-section2 {
+  color: white;
+  margin-top: -13px;
+}
+
+.call-icon {
+  width: 5%;
+}
+.number {
+  margin-left: 5%;
+}
+.mail {
+  margin-top: 5%;
+  margin-left: 5%;
+}
+.location-icon {
+  width: 5%;
+}
+.location {
+  margin-top: 5%;
+  margin-left: 3%;
+  font-size: 14px;
+}
+.footer-title {
+  position: relative;
+  margin-top: 26%;
+  margin-bottom: 10px;
+}
+.footer-link p {
+  margin-bottom: 8px;
+}
+.blackbackground {
+  width: 100%;
+  min-height: 70px;
+  margin-top: 15px;
+}
+.social-links {
+  color: white;
+  display: flex;
+  gap: 40px;
+  margin-top: 2%;
+}
+.footer-bottom {
+  padding: 230x;
+  display: flex;
+  justify-content: space-between;
+}
+
+.follow-label {
+  color: #8e8e8e;
+  font-weight: 400;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.copyright {
+  color: white;
+  margin-top: 2%;
+  margin-right: 2%;
+}
