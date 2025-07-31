@@ -1,15 +1,16 @@
 import "./MugamAlamiHomePage.css";
-import symbolic from "./assets/symbolic.svg";
-import symbolic2 from "./assets/symbolic2.svg";
-import musicialgroup from "./assets/musicialgroup.png";
-import city from "./assets/city.png";
-import news from "./assets/News hover.png";
-import room from "./assets/room.png";
-import cubic from "./assets/cubic.svg";
-import blackbackground from "./assets/blackbackground.png";
-import logo from "./assets/logo.svg";
-import call from "./assets/call.svg";
-import location from "./assets/location.svg";
+
+import symbolic from "../assets/symbolic1.svg";
+import symbolic2 from "../assets/symbolic2.svg";
+import musicialgroup from "../assets/musicialgroup.png";
+import city from "../assets/city.png";
+import news from "../assets/News hover.png";
+import room from "../assets/room.png";
+import cubic from "../assets/cubic.svg";
+import blackbackground from "../assets/blackbackground.png";
+import logo from "../assets/logo.svg";
+import call from "../assets/call.svg";
+import location from "../assets/location.svg";
 
 function MugamAlamiHomePage() {
   return (

@@ -28,18 +28,20 @@
   font-weight: 400;
   font-size: 150px;
   color: black;
-  margin-left: 100px;
+   padding-left: 100px;  /* dizayn qalır, amma boşluq DOM xaricinə çıxmır */
+  margin-left: 0;    
 }
+
 .about-content {
   gap: 40px;
   padding: 0px 5px;
   flex-wrap: wrap;
-  margin-left: 70px;
+   padding-left: 70px;
 }
 .musicians-image {
   width: 40%;
   margin-top: -30px;
-  margin-left: 30px;
+ padding-left: 30px;
 }
 .about-image-container {
   margin-bottom: 50px;
@@ -75,8 +77,9 @@
   flex-wrap: wrap;
   gap: 15px;
   justify-content: center;
-  margin-top: 95px;
+  margin-top: 75px;
   width: 100%;
+ margin-bottom: 40px;
 }
 
 .gallery-img1 {

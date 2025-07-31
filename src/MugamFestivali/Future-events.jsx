@@ -1,7 +1,7 @@
 import "./Future-events.css";
-import MugamFinal from "./assets/mughamfinal.png";
-import Line2 from "./assets/Line 2.png";
-import Elavet from "./assets/plus.svg";
+import MugamFinal from "../assets/final.png";
+import Line2 from "../assets/Line 2.png";
+import Elavet from "../assets/plus.svg";
 function FutureEvents() {
   return (
     <div className="Events-content">

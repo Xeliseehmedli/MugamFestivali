@@ -1,21 +1,30 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import HomePage from "./HomePage";
-import About from "./about";
-import Registration from "./Registration";
-import FutureEvents from "./Future-events";
-import MugamAlamiHomePage from "./MugamAlamiHomePage";
+import "./App.css";
+import HomePage from "./MugamFestivali/HomePage";
+import About from "./MugamFestivali/About";
+import Registration from "./MugamFestivali/Registration";
+import FutureEvents from "./MugamFestivali/Future-events";
+import MugamAlamiHomePage from "./MugamFestivali/MugamAlamiHomePage";
+
 
 function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/register" element={<Registration />} />
-        <Route path="/events" element={<FutureEvents />} />
-        <Route path="/mugam" element={<MugamAlamiHomePage />} />
-      </Routes>
-    </BrowserRouter>
+    <main className="">
+      <section className="section">
+        <HomePage />
+      </section>
+      <section className="section">
+        <About />
+      </section>
+      <section className="section">
+        <Registration />
+      </section>
+      <section className="section">
+        <FutureEvents />
+      </section>
+      <section className="section">
+        <MugamAlamiHomePage />
+      </section>
+    </main>
   );
 }
 

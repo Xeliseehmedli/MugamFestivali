@@ -1,13 +1,13 @@
 import "./About.css";
-import aboutBackground from "./assets/about-backg.jpg";
-import aboutComp from "./assets/about-comp.png";
-import group from "./assets/group.png";
-import festival1 from "./assets/festival1.png";
-import festival2 from "./assets/festival2.png";
-import festival3 from "./assets/festival3.png";
-import festival4 from "./assets/festival4.png";
-import festival5 from "./assets/festival5.png";
-import festival6 from "./assets/festival6.png";
+import aboutBackground from "../assets/about-backg.jpg";
+import aboutComp from "../assets/about-comp.png";
+import group from "../assets/group.png";
+import festival1 from "../assets/festival1.png";
+import festival2 from "../assets/festival2.png";
+import festival3 from "../assets/festival3.png";
+import festival4 from "../assets/festival4.png";
+import festival5 from "../assets/festival5.png";
+import festival6 from "../assets/festival6.png";
 
 function About() {
   return (
